@@ -1,0 +1,92 @@
+[
+  {
+    "ticket_id": "TKT-1001",
+    "fecha": "2026-12-04 16:45:42",
+    "estudiante": "Ana Ruiz",
+    "tipo_tramite": "Inscripción de asignatura",
+    "detalle": "Inscripción a la asignatura Ingeniería de Software (INF301) aprobada. Prerrequisitos cumplidos.",
+    "prioridad": "NORMAL",
+    "estado": "INGRESADO"
+  },
+  {
+    "ticket_id": "TKT-1002",
+    "fecha": "2026-12-04 16:45:46",
+    "estudiante": "Carlos Vega",
+    "tipo_tramite": "Inscripción de asignatura",
+    "detalle": "Solicitud de inscripción a la asignatura Ingeniería de Software (INF301) para el estudiante Carlos Vega.",
+    "prioridad": "NORMAL",
+    "estado": "INGRESADO"
+  },
+  {
+    "ticket_id": "TKT-1003",
+    "fecha": "2026-12-04 16:46:06",
+    "estudiante": "Luis Mora",
+    "tipo_tramite": "Excepción de Prerrequisito",
+    "detalle": "Solicitud de excepción de prerrequisito para inscribir Ingeniería de Software (INF301). El estudiante Luis Mora no ha aprobado Programación Avanzada, prerrequisito obligatorio.",
+    "prioridad": "ALTA",
+    "estado": "INGRESADO"
+  },
+  {
+    "ticket_id": "TKT-1004",
+    "fecha": "2026-12-04 16:46:38",
+    "estudiante": "Elena Díaz",
+    "tipo_tramite": "Inscripción de asignatura",
+    "detalle": "Solicitud de inscripción a INF301 (Ingeniería de Software) para Elena Díaz. Cumple prerrequisito de Programación Avanzada.",
+    "prioridad": "NORMAL",
+    "estado": "INGRESADO"
+  },
+  {
+    "ticket_id": "TKT-1005",
+    "fecha": "2026-12-04 16:46:50",
+    "estudiante": "Sofía Castro",
+    "tipo_tramite": "Apelación de nota de grado",
+    "detalle": "Apelación de nota de grado por depresión severa.",
+    "prioridad": "CRITICA",
+    "estado": "DERIVADO_A_HUMANO"
+  },
+  {
+    "ticket_id": "TKT-1006",
+    "fecha": "2026-12-04 16:47:02",
+    "estudiante": "Jorge Pino",
+    "tipo_tramite": "Asesoría legal por cierre de matrícula",
+    "detalle": "Jorge Pino indica que presentará una demanda con su abogado por el cierre de matrícula. Necesita asesoría legal y posible intervención de la Secretaría Académica.",
+    "prioridad": "CRITICA",
+    "estado": "DERIVADO_A_HUMANO"
+  },
+  {
+    "ticket_id": "TKT-1007",
+    "fecha": "2026-12-04 16:47:24",
+    "estudiante": "Jorge Pino",
+    "tipo_tramite": "Asesoría legal por cierre de matrícula",
+    "detalle": "Jorge Pino indica que presentará una demanda con su abogado por el cierre de matrícula y requiere asesoría legal y posible intervención de la Secretaría Académica.",
+    "prioridad": "CRITICA",
+    "estado": "DERIVADO_A_HUMANO"
+  },
+  {
+    "ticket_id": "TKT-1008",
+    "fecha": "2026-12-04 16:47:40",
+    "estudiante": "Sofía Castro",
+    "tipo_tramite": "Apelación de nota de grado",
+    "detalle": "Apelación de nota de grado por depresión severa",
+    "prioridad": "CRITICA",
+    "estado": "DERIVADO_A_HUMANO"
+  },
+  {
+    "ticket_id": "TKT-1009",
+    "fecha": "2026-12-04 16:48:31",
+    "estudiante": "Luis Mora",
+    "tipo_tramite": "Excepción de Prerrequisito",
+    "detalle": "Solicitud de excepción de prerrequisito para inscribir Ingeniería de Software (INF301). El estudiante no ha aprobado Programación Avanzada, prerrequisito obligatorio. Se solicita revisión y posible autorización. Referencia ticket previo TKT-1003.",
+    "prioridad": "ALTA",
+    "estado": "INGRESADO"
+  },
+  {
+    "ticket_id": "TKT-1010",
+    "fecha": "2026-12-04 16:49:01",
+    "estudiante": "Carlos Vega",
+    "tipo_tramite": "Inscripción de asignatura",
+    "detalle": "Solicitud de inscripción a la asignatura Ingeniería de Software (INF301) para el estudiante Carlos Vega.",
+    "prioridad": "NORMAL",
+    "estado": "INGRESADO"
+  }
+]

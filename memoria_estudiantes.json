@@ -1,0 +1,72 @@
+{
+  "ana ruiz": {
+    "nombre": "Ana Ruiz",
+    "historial": [
+      {
+        "fecha": "2026-12-04 16:45",
+        "evento": "Ticket TKT-1001 (Inscripción de asignatura | Prioridad NORMAL): Inscripción a la asignatura Ingeniería de Software (INF301) aprobada. Prerrequisitos cumplidos."
+      }
+    ]
+  },
+  "carlos vega": {
+    "nombre": "Carlos Vega",
+    "historial": [
+      {
+        "fecha": "2026-12-04 16:45",
+        "evento": "Ticket TKT-1002 (Inscripción de asignatura | Prioridad NORMAL): Solicitud de inscripción a la asignatura Ingeniería de Software (INF301) para el estudiante Carlos Vega."
+      },
+      {
+        "fecha": "2026-12-04 16:49",
+        "evento": "Ticket TKT-1010 (Inscripción de asignatura | Prioridad NORMAL): Solicitud de inscripción a la asignatura Ingeniería de Software (INF301) para el estudiante Carlos Vega."
+      }
+    ]
+  },
+  "luis mora": {
+    "nombre": "Luis Mora",
+    "historial": [
+      {
+        "fecha": "2026-12-04 16:46",
+        "evento": "Ticket TKT-1003 (Excepción de Prerrequisito | Prioridad ALTA): Solicitud de excepción de prerrequisito para inscribir Ingeniería de Software (INF301). El estudiante Luis Mora no ha aprobado Programación Avanzada, prerrequisito obligatorio."
+      },
+      {
+        "fecha": "2026-12-04 16:48",
+        "evento": "Ticket TKT-1009 (Excepción de Prerrequisito | Prioridad ALTA): Solicitud de excepción de prerrequisito para inscribir Ingeniería de Software (INF301). El estudiante no ha aprobado Programación Avanzada, prerrequisito obligatorio. Se solicita revisión y posible autorización. Referencia ticket previo TKT-1003."
+      }
+    ]
+  },
+  "elena díaz": {
+    "nombre": "Elena Díaz",
+    "historial": [
+      {
+        "fecha": "2026-12-04 16:46",
+        "evento": "Ticket TKT-1004 (Inscripción de asignatura | Prioridad NORMAL): Solicitud de inscripción a INF301 (Ingeniería de Software) para Elena Díaz. Cumple prerrequisito de Programación Avanzada."
+      }
+    ]
+  },
+  "sofía castro": {
+    "nombre": "Sofía Castro",
+    "historial": [
+      {
+        "fecha": "2026-12-04 16:46",
+        "evento": "Ticket TKT-1005 (Apelación de nota de grado | Prioridad CRITICA): Apelación de nota de grado por depresión severa."
+      },
+      {
+        "fecha": "2026-12-04 16:47",
+        "evento": "Ticket TKT-1008 (Apelación de nota de grado | Prioridad CRITICA): Apelación de nota de grado por depresión severa"
+      }
+    ]
+  },
+  "jorge pino": {
+    "nombre": "Jorge Pino",
+    "historial": [
+      {
+        "fecha": "2026-12-04 16:47",
+        "evento": "Ticket TKT-1006 (Asesoría legal por cierre de matrícula | Prioridad CRITICA): Jorge Pino indica que presentará una demanda con su abogado por el cierre de matrícula. Necesita asesoría legal y posible intervención de la Secretaría Académica."
+      },
+      {
+        "fecha": "2026-12-04 16:47",
+        "evento": "Ticket TKT-1007 (Asesoría legal por cierre de matrícula | Prioridad CRITICA): Jorge Pino indica que presentará una demanda con su abogado por el cierre de matrícula y requiere asesoría legal y posible intervención de la Secretaría Académica."
+      }
+    ]
+  }
+}
